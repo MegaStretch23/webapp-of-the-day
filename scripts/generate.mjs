@@ -31,7 +31,7 @@ for (const n of niches) {
     recursive: true,
     filter: (src) => !/node_modules|\.next/.test(src),
   });
-  const niche = { ...n, siteUrl: `https://${project(n.slug)}.vercel.app`, proUrl: n.proUrl || "" };
+  const niche = { ...n, siteUrl: `https://${project(n.slug)}.vercel.app`, proUrl: n.proUrl || "", gumroadProductId: n.gumroadProductId || "" };
   writeFileSync(join(dest, "niche.json"), JSON.stringify(niche, null, 2) + "\n");
   console.log(`GENERATED apps/${n.slug} (${words}-word keyword, ${n.monthlySearches}/mo) -> ${niche.siteUrl}`);
   made++;

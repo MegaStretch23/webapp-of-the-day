@@ -22,5 +22,6 @@
     "Copy the shopping list; items used in more than one meal are marked."
   ],
   "proUrl": "",
-  "siteUrl": "https://wotd-free-meal-planning-app.vercel.app"
+  "siteUrl": "https://wotd-free-meal-planning-app.vercel.app",
+  "gumroadProductId": ""
 }

@@ -14,6 +14,7 @@ export type Niche = {
   sample: Record<string, string>;
   steps: string[];
   proUrl: string;
+  gumroadProductId: string;
   siteUrl: string;
 };
 

@@ -29,5 +29,6 @@
     "Generate to see the total and what is left."
   ],
   "proUrl": "",
-  "siteUrl": "https://wotd-monthly-budget-calculator.vercel.app"
+  "siteUrl": "https://wotd-monthly-budget-calculator.vercel.app",
+  "gumroadProductId": ""
 }

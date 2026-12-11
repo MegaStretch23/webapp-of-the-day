@@ -4,6 +4,7 @@ import { useState } from "react";
 import { N } from "@/lib/niche";
 import { run, type Values } from "@/lib/kinds";
 import Onboarding from "./Onboarding";
+import ProExport from "./ProExport";
 
 export default function Tool() {
   const [values, setValues] = useState<Values>({});
@@ -68,6 +69,7 @@ export default function Tool() {
                   <a className="ghost" href={N.proUrl} rel="noopener">Pro version</a>
                 )}
               </div>
+              <ProExport values={values} />
             </>
           ) : (
             <p className="error">{result.text}</p>

@@ -9,5 +9,6 @@
   "sample": {},
   "steps": [],
   "proUrl": "",
-  "siteUrl": "https://example.invalid"
+  "siteUrl": "https://example.invalid",
+  "gumroadProductId": ""
 }

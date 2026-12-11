@@ -35,5 +35,6 @@
     "Set the tax rate, Generate, then print."
   ],
   "proUrl": "",
-  "siteUrl": "https://wotd-receipt-maker-with-items.vercel.app"
+  "siteUrl": "https://wotd-receipt-maker-with-items.vercel.app",
+  "gumroadProductId": ""
 }

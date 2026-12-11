@@ -35,5 +35,6 @@
     "Set the tax rate, then Generate."
   ],
   "proUrl": "",
-  "siteUrl": "https://wotd-freelance-invoice-generator.vercel.app"
+  "siteUrl": "https://wotd-freelance-invoice-generator.vercel.app",
+  "gumroadProductId": ""
 }
