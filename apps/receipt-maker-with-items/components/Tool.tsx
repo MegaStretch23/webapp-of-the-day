@@ -24,8 +24,9 @@ export default function Tool() {
   }
 
   return (
-    <div className="card">
+    <>
       <Onboarding slug={N.slug} />
+      <div className="card">
       <form onSubmit={submit}>
         {N.fields.map((f) => (
           <label key={f.name} className="field">
@@ -73,6 +74,7 @@ export default function Tool() {
           )}
         </section>
       )}
-    </div>
+      </div>
+    </>
   );
 }
