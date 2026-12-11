@@ -1,0 +1,39 @@
+{
+  "slug": "receipt-maker-with-items",
+  "title": "Receipt Maker with Items",
+  "keyword": "receipt maker with items",
+  "kind": "invoice",
+  "monthlySearches": 10,
+  "description": "Write a receipt that lists each item, its quantity and price, the tax and the total.",
+  "fields": [
+    {
+      "name": "to",
+      "label": "Customer",
+      "type": "text"
+    },
+    {
+      "name": "items",
+      "label": "Items: item | quantity | unit price (one per line)",
+      "type": "textarea",
+      "placeholder": "Coffee | 2 | 3.50"
+    },
+    {
+      "name": "tax",
+      "label": "Tax rate (%)",
+      "type": "number",
+      "placeholder": "0"
+    }
+  ],
+  "sample": {
+    "to": "Walk-in customer",
+    "items": "Coffee | 2 | 3.50\nMuffin | 1 | 2.75",
+    "tax": "6"
+  },
+  "steps": [
+    "Enter the customer name if you have one.",
+    "Add each item: item | quantity | unit price.",
+    "Set the tax rate, Generate, then print."
+  ],
+  "proUrl": "",
+  "siteUrl": "https://wotd-receipt-maker-with-items.vercel.app"
+}

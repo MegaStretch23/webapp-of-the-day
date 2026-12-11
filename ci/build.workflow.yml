@@ -1,0 +1,23 @@
+name: build-apps
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+jobs:
+  scaffold-and-build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Scaffold from niches.json (fails if the generated tree differs from apps/)
+        run: |
+          node scripts/generate.mjs
+          git diff --exit-code -- apps/ || (echo "apps/ is stale: run node scripts/generate.mjs and commit" && exit 1)
+      - name: Build every app
+        run: |
+          for d in apps/*/; do
+            (cd "$d" && npm ci --no-audit --no-fund && npx next build)
+          done

@@ -1,0 +1,33 @@
+{
+  "slug": "monthly-budget-calculator",
+  "title": "Monthly Budget Calculator",
+  "keyword": "monthly budget calculator free",
+  "kind": "budget",
+  "monthlySearches": 10,
+  "description": "Enter your monthly income and each expense to see the share of income each one takes and what is left.",
+  "fields": [
+    {
+      "name": "income",
+      "label": "Monthly income ($)",
+      "type": "number",
+      "placeholder": "3200"
+    },
+    {
+      "name": "expenses",
+      "label": "Expenses: name | amount (one per line)",
+      "type": "textarea",
+      "placeholder": "Rent | 1100"
+    }
+  ],
+  "sample": {
+    "income": "3200",
+    "expenses": "Rent | 1100\nGroceries | 420\nCar | 310\nPhone | 60"
+  },
+  "steps": [
+    "Enter your take-home income for the month.",
+    "Add each expense on its own line.",
+    "Generate to see the total and what is left."
+  ],
+  "proUrl": "",
+  "siteUrl": "https://wotd-monthly-budget-calculator.vercel.app"
+}

@@ -1,0 +1,26 @@
+{
+  "slug": "free-meal-planning-app",
+  "title": "Free Meal Planning App",
+  "keyword": "free meal planning app",
+  "kind": "meal-plan",
+  "monthlySearches": 10,
+  "description": "List the week's meals with their ingredients and get one shopping list with duplicates merged.",
+  "fields": [
+    {
+      "name": "meals",
+      "label": "Meals: name | ingredients separated by commas (one per line)",
+      "type": "textarea",
+      "placeholder": "Pasta | pasta, garlic, olive oil, parmesan"
+    }
+  ],
+  "sample": {
+    "meals": "Pasta | pasta, garlic, olive oil, parmesan\nStir fry | rice, soy sauce, garlic, broccoli\nOmelette | eggs, butter, parmesan"
+  },
+  "steps": [
+    "List each meal on its own line with its ingredients.",
+    "Press Generate.",
+    "Copy the shopping list; items used in more than one meal are marked."
+  ],
+  "proUrl": "",
+  "siteUrl": "https://wotd-free-meal-planning-app.vercel.app"
+}

@@ -1,0 +1,81 @@
+[
+  {
+    "slug": "apa-citation-generator",
+    "title": "APA Citation Generator",
+    "keyword": "citation generator for apa",
+    "kind": "citation",
+    "monthlySearches": 1300,
+    "description": "Build an APA 7 reference for a web page from the author, year, title, site and URL you type.",
+    "fields": [
+      { "name": "author", "label": "Author (Last, F. M.)", "type": "text", "placeholder": "Doe, J. A." },
+      { "name": "year", "label": "Year", "type": "text", "placeholder": "2024" },
+      { "name": "title", "label": "Title of the page", "type": "text" },
+      { "name": "site", "label": "Site name", "type": "text" },
+      { "name": "url", "label": "URL", "type": "text" }
+    ],
+    "sample": { "author": "Doe, J. A.", "year": "2024", "title": "Study habits of first-year students", "site": "Example University", "url": "https://example.edu/study-habits" },
+    "steps": ["Type the author as Last, F. M.", "Add the year, the page title and the site name.", "Press Generate and copy the reference."],
+    "proUrl": ""
+  },
+  {
+    "slug": "freelance-invoice-generator",
+    "title": "Invoice Generator for Freelancers",
+    "keyword": "invoice generator for freelancers",
+    "kind": "invoice",
+    "monthlySearches": 10,
+    "description": "Turn a list of work items into a total with tax, ready to copy or print.",
+    "fields": [
+      { "name": "to", "label": "Client", "type": "text" },
+      { "name": "items", "label": "Items: description | quantity | unit price (one per line)", "type": "textarea", "placeholder": "Logo design | 1 | 350" },
+      { "name": "tax", "label": "Tax rate (%)", "type": "number", "placeholder": "0" }
+    ],
+    "sample": { "to": "Acme Ltd", "items": "Logo design | 1 | 350\nRevisions | 3 | 75", "tax": "8" },
+    "steps": ["Enter the client name.", "Add one line per item: description | quantity | unit price.", "Set the tax rate, then Generate."],
+    "proUrl": ""
+  },
+  {
+    "slug": "free-meal-planning-app",
+    "title": "Free Meal Planning App",
+    "keyword": "free meal planning app",
+    "kind": "meal-plan",
+    "monthlySearches": 10,
+    "description": "List the week's meals with their ingredients and get one shopping list with duplicates merged.",
+    "fields": [
+      { "name": "meals", "label": "Meals: name | ingredients separated by commas (one per line)", "type": "textarea", "placeholder": "Pasta | pasta, garlic, olive oil, parmesan" }
+    ],
+    "sample": { "meals": "Pasta | pasta, garlic, olive oil, parmesan\nStir fry | rice, soy sauce, garlic, broccoli\nOmelette | eggs, butter, parmesan" },
+    "steps": ["List each meal on its own line with its ingredients.", "Press Generate.", "Copy the shopping list; items used in more than one meal are marked."],
+    "proUrl": ""
+  },
+  {
+    "slug": "monthly-budget-calculator",
+    "title": "Monthly Budget Calculator",
+    "keyword": "monthly budget calculator free",
+    "kind": "budget",
+    "monthlySearches": 10,
+    "description": "Enter your monthly income and each expense to see the share of income each one takes and what is left.",
+    "fields": [
+      { "name": "income", "label": "Monthly income ($)", "type": "number", "placeholder": "3200" },
+      { "name": "expenses", "label": "Expenses: name | amount (one per line)", "type": "textarea", "placeholder": "Rent | 1100" }
+    ],
+    "sample": { "income": "3200", "expenses": "Rent | 1100\nGroceries | 420\nCar | 310\nPhone | 60" },
+    "steps": ["Enter your take-home income for the month.", "Add each expense on its own line.", "Generate to see the total and what is left."],
+    "proUrl": ""
+  },
+  {
+    "slug": "receipt-maker-with-items",
+    "title": "Receipt Maker with Items",
+    "keyword": "receipt maker with items",
+    "kind": "invoice",
+    "monthlySearches": 10,
+    "description": "Write a receipt that lists each item, its quantity and price, the tax and the total.",
+    "fields": [
+      { "name": "to", "label": "Customer", "type": "text" },
+      { "name": "items", "label": "Items: item | quantity | unit price (one per line)", "type": "textarea", "placeholder": "Coffee | 2 | 3.50" },
+      { "name": "tax", "label": "Tax rate (%)", "type": "number", "placeholder": "0" }
+    ],
+    "sample": { "to": "Walk-in customer", "items": "Coffee | 2 | 3.50\nMuffin | 1 | 2.75", "tax": "6" },
+    "steps": ["Enter the customer name if you have one.", "Add each item: item | quantity | unit price.", "Set the tax rate, Generate, then print."],
+    "proUrl": ""
+  }
+]

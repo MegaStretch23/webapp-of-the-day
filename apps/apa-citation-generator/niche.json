@@ -1,0 +1,51 @@
+{
+  "slug": "apa-citation-generator",
+  "title": "APA Citation Generator",
+  "keyword": "citation generator for apa",
+  "kind": "citation",
+  "monthlySearches": 1300,
+  "description": "Build an APA 7 reference for a web page from the author, year, title, site and URL you type.",
+  "fields": [
+    {
+      "name": "author",
+      "label": "Author (Last, F. M.)",
+      "type": "text",
+      "placeholder": "Doe, J. A."
+    },
+    {
+      "name": "year",
+      "label": "Year",
+      "type": "text",
+      "placeholder": "2024"
+    },
+    {
+      "name": "title",
+      "label": "Title of the page",
+      "type": "text"
+    },
+    {
+      "name": "site",
+      "label": "Site name",
+      "type": "text"
+    },
+    {
+      "name": "url",
+      "label": "URL",
+      "type": "text"
+    }
+  ],
+  "sample": {
+    "author": "Doe, J. A.",
+    "year": "2024",
+    "title": "Study habits of first-year students",
+    "site": "Example University",
+    "url": "https://example.edu/study-habits"
+  },
+  "steps": [
+    "Type the author as Last, F. M.",
+    "Add the year, the page title and the site name.",
+    "Press Generate and copy the reference."
+  ],
+  "proUrl": "",
+  "siteUrl": "https://wotd-apa-citation-generator.vercel.app"
+}
