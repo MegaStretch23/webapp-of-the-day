@@ -15,7 +15,8 @@
     ],
     "sample": { "author": "Doe, J. A.", "year": "2024", "title": "Study habits of first-year students", "site": "Example University", "url": "https://example.edu/study-habits" },
     "steps": ["Type the author as Last, F. M.", "Add the year, the page title and the site name.", "Press Generate and copy the reference."],
-    "proUrl": ""
+    "proUrl": "https://vedovino.gumroad.com/l/inush",
+    "gumroadProductId": "sQhiVpzH64tG36m9E8Bwxg=="
   },
   {
     "slug": "freelance-invoice-generator",
@@ -31,7 +32,8 @@
     ],
     "sample": { "to": "Acme Ltd", "items": "Logo design | 1 | 350\nRevisions | 3 | 75", "tax": "8" },
     "steps": ["Enter the client name.", "Add one line per item: description | quantity | unit price.", "Set the tax rate, then Generate."],
-    "proUrl": ""
+    "proUrl": "https://vedovino.gumroad.com/l/vnpfjh",
+    "gumroadProductId": "6GccgU5y6O-Kk5Vu0OunZQ=="
   },
   {
     "slug": "free-meal-planning-app",
@@ -45,7 +47,8 @@
     ],
     "sample": { "meals": "Pasta | pasta, garlic, olive oil, parmesan\nStir fry | rice, soy sauce, garlic, broccoli\nOmelette | eggs, butter, parmesan" },
     "steps": ["List each meal on its own line with its ingredients.", "Press Generate.", "Copy the shopping list; items used in more than one meal are marked."],
-    "proUrl": ""
+    "proUrl": "https://vedovino.gumroad.com/l/eikdro",
+    "gumroadProductId": "_m-97c880RuNCXpm6hN4tA=="
   },
   {
     "slug": "monthly-budget-calculator",
@@ -60,7 +63,8 @@
     ],
     "sample": { "income": "3200", "expenses": "Rent | 1100\nGroceries | 420\nCar | 310\nPhone | 60" },
     "steps": ["Enter your take-home income for the month.", "Add each expense on its own line.", "Generate to see the total and what is left."],
-    "proUrl": ""
+    "proUrl": "https://vedovino.gumroad.com/l/tdhvvi",
+    "gumroadProductId": "ON420jOS4KkTI5MWGv5RoQ=="
   },
   {
     "slug": "receipt-maker-with-items",
@@ -76,6 +80,7 @@
     ],
     "sample": { "to": "Walk-in customer", "items": "Coffee | 2 | 3.50\nMuffin | 1 | 2.75", "tax": "6" },
     "steps": ["Enter the customer name if you have one.", "Add each item: item | quantity | unit price.", "Set the tax rate, Generate, then print."],
-    "proUrl": ""
+    "proUrl": "https://vedovino.gumroad.com/l/xoxenpn",
+    "gumroadProductId": "HYtXipFXS58-8VDCwkLDHg=="
   }
 ]

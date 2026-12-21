@@ -39,6 +39,15 @@ export default function ProExport({ values }: { values: Record<string, string> }
   return (
     <details className="pro">
       <summary>Pro export (license key)</summary>
+      <p className="lede">
+        Pro saves the result as a .txt file. It needs a license key, checked online each time you export.
+        {N.proUrl && (
+          <>
+            {" "}
+            <a href={N.proUrl} rel="noopener">Get a license key on Gumroad</a>.
+          </>
+        )}
+      </p>
       <label className="field">
         <span>License key</span>
         <input value={key} onChange={(e) => setKey(e.target.value)} autoComplete="off" />
