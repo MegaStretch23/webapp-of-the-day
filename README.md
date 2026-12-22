@@ -46,4 +46,4 @@ Each app is free. Pro adds one thing: the result as a downloadable .txt file. It
 - Keywords are taken from a Keyword Planner read. A niche with volume under 10 a month is a weak test, not a validated market.
 
 ## CI
-The build workflow is at `ci/build.workflow.yml`. It is not yet under `.github/workflows/`: the GitHub token used to publish this repo has no `workflow` scope, so GitHub refuses that path. Install it with `mkdir -p .github/workflows && git mv ci/build.workflow.yml .github/workflows/build.yml` once the scope is added. Until then each app is built by Vercel at deploy time.
+`.github/workflows/build.yml` runs on every push to main and on pull requests: it re-scaffolds the apps from `niches.json` (fails if `apps/` is stale) and builds every app.
