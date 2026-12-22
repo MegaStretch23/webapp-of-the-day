@@ -20,7 +20,9 @@ export default function RootLayout({ children }: { children: ReactNode }) {
           </nav>
         </header>
         <main>{children}</main>
-        <footer className="foot">Runs in your browser. Nothing you type is stored on a server.</footer>
+        <footer className="foot">Runs in your browser. Nothing you type is stored on a server. Page visits are counted without cookies.</footer>
+        {/* Vercel Web Analytics: cookieless visit counts, so the 7-day traffic read has a number. Serves only when analytics is on for the project. */}
+        <script defer src="/_vercel/insights/script.js" />
       </body>
     </html>
   );

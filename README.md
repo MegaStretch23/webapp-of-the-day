@@ -20,10 +20,19 @@ cd apps/<slug> && npm ci && npx next build && npx next start
 
 Directory: https://wotd-directory.vercel.app/
 
+## Traffic reads
+
+| read date (UTC) | window | visits (six sites) | Pro keys sold (five products) | source |
+|---|---|---|---|---|
+| 2026-12-22 | 2026-12-11 to 2026-12-22 | not measured | 0 | Gumroad API sales count per product. Visits: no counter was installed in this window, so there is no number, not a zero. |
+
+Visit counting started on 2026-12-22: Vercel Web Analytics (cookieless) is on for all six sites and each page loads `/_vercel/insights/script.js`. The first 7-day read with a visit number is due 2026-12-29. The targets set for the test were 2,000 organic visits and 10 paid keys in 7 days; the first window ended with 0 keys sold and no visit number.
+
 ## What an app contains
 - `/` the tool, with a three-step first-visit guide (stored in the browser only).
 - `/guide` the pSEO page: the keyword, the steps, and an example output that the app's own tool produced from the sample inputs.
 - `/sitemap.xml` and `/robots.txt`.
+- A cookieless visit counter (Vercel Web Analytics). Nothing typed into a tool is sent to it.
 
 ## Pro export
 Each app is free. Pro adds one thing: the result as a downloadable .txt file. It is sold as a Gumroad license key, one product per app (links in the table above; set on 2026-12-21). The key is checked on the server with Gumroad on every export (`app/api/pro/export/route.ts`, `lib/license.ts`); an app with no `gumroadProductId` in `niches.json` answers 403. No sale has been made yet, so the export has been exercised with a stubbed Gumroad answer and with real invalid keys, not with a purchased key.
