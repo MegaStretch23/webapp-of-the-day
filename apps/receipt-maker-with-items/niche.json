@@ -34,7 +34,7 @@
     "Add each item: item | quantity | unit price.",
     "Set the tax rate, Generate, then print."
   ],
-  "proUrl": "https://vedovino.gumroad.com/l/xoxenpn",
+  "proUrl": "https://vedovino.gumroad.com/l/xoxenpn?utm_source=webapp&utm_medium=app&utm_campaign=receipt-maker-with-items",
   "gumroadProductId": "HYtXipFXS58-8VDCwkLDHg==",
   "siteUrl": "https://wotd-receipt-maker-with-items.vercel.app"
 }

@@ -34,7 +34,7 @@
     "Add one line per item: description | quantity | unit price.",
     "Set the tax rate, then Generate."
   ],
-  "proUrl": "https://vedovino.gumroad.com/l/vnpfjh",
+  "proUrl": "https://vedovino.gumroad.com/l/vnpfjh?utm_source=webapp&utm_medium=app&utm_campaign=freelance-invoice-generator",
   "gumroadProductId": "6GccgU5y6O-Kk5Vu0OunZQ==",
   "siteUrl": "https://wotd-freelance-invoice-generator.vercel.app"
 }
