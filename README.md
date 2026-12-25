@@ -12,11 +12,11 @@ cd apps/<slug> && npm ci && npx next build && npx next start
 
 | app | keyword | monthly searches (Keyword Planner read, 2026-12-11) | live | Pro export key ($5, one-time) |
 |---|---|---|---|---|
-| APA Citation Generator | citation generator for apa | 1300 | https://wotd-apa-citation-generator.vercel.app/ | https://vedovino.gumroad.com/l/inush |
-| Invoice Generator for Freelancers | invoice generator for freelancers | 10 | https://wotd-freelance-invoice-generator.vercel.app/ | https://vedovino.gumroad.com/l/vnpfjh |
-| Free Meal Planning App | free meal planning app | 10 | https://wotd-free-meal-planning-app.vercel.app/ | https://vedovino.gumroad.com/l/eikdro |
-| Monthly Budget Calculator | monthly budget calculator free | 10 | https://wotd-monthly-budget-calculator.vercel.app/ | https://vedovino.gumroad.com/l/tdhvvi |
-| Receipt Maker with Items | receipt maker with items | 10 | https://wotd-receipt-maker-with-items.vercel.app/ | https://vedovino.gumroad.com/l/xoxenpn |
+| APA Citation Generator | citation generator for apa | 1300 | https://wotd-apa-citation-generator.vercel.app/ | https://vedovino.gumroad.com/l/inush?utm_source=github&utm_medium=readme&utm_campaign=webapp-of-the-day |
+| Invoice Generator for Freelancers | invoice generator for freelancers | 10 | https://wotd-freelance-invoice-generator.vercel.app/ | https://vedovino.gumroad.com/l/vnpfjh?utm_source=github&utm_medium=readme&utm_campaign=webapp-of-the-day |
+| Free Meal Planning App | free meal planning app | 10 | https://wotd-free-meal-planning-app.vercel.app/ | https://vedovino.gumroad.com/l/eikdro?utm_source=github&utm_medium=readme&utm_campaign=webapp-of-the-day |
+| Monthly Budget Calculator | monthly budget calculator free | 10 | https://wotd-monthly-budget-calculator.vercel.app/ | https://vedovino.gumroad.com/l/tdhvvi?utm_source=github&utm_medium=readme&utm_campaign=webapp-of-the-day |
+| Receipt Maker with Items | receipt maker with items | 10 | https://wotd-receipt-maker-with-items.vercel.app/ | https://vedovino.gumroad.com/l/xoxenpn?utm_source=github&utm_medium=readme&utm_campaign=webapp-of-the-day |
 
 Directory: https://wotd-directory.vercel.app/
 
